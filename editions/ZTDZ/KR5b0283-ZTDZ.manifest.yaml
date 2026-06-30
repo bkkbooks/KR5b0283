@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0283/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0283/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝生纂錄
+  date: '2015-08-29 00:15:41.383884'
+  source:
+    repository: kanripo
+    path: KR5b0283
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0283_000-ZTDZ.yaml, hash: 'sha256:6610a24d8e481c2f8d2bcc066d878cbb6936378d3efb138d93d8e2c13a5df3d0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0283_000-ZTDZ.markers.yaml, hash: 'sha256:7eb0af89ce65a71223b00a373ab565b26aec445737cb5f17945312ba4ad5b2b1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0283_SJB_000-100707b
+    span:
+    - body
+    - 0
+    - 8788
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1860d881796a3a81ff99d23a4f3a738d70a38f20881e5f4bf706ee0f15487525
